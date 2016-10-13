@@ -1,5 +1,12 @@
 # emacs-ycmd wiki
 ## Ycmd server timeout
-  [#267](https://github.com/abingham/emacs-ycmd/issues/267),[#360](https://github.com/abingham/emacs-ycmd/issues/360):
-be sure that you use the correct version of python
-`(set-variable 'ycmd-server-command '("python" "/path/to/ycmd/package") python2 for python3`
+* [#215](https://github.com/abingham/emacs-ycmd/issues/215), [#267](https://github.com/abingham/emacs-ycmd/issues/267), [#360](https://github.com/abingham/emacs-ycmd/issues/360)  
+    be sure that you use the same version of python used to compile ycmd  
+    `(set-variable 'ycmd-server-command '("python2" "/path/to/ycmd/package")`  
+    or  
+    `(set-variable 'ycmd-server-command '("python3" "/path/to/ycmd/package")`
+* [#344](https://github.com/abingham/emacs-ycmd/issues/344)  
+    be sure that there is no proxy, to test it you could launch emacs with no_proxy environment variable:  
+    `$ no_proxy="127.0.0.1" emacs`
+* [#365](https://github.com/abingham/emacs-ycmd/issues/365)  
+    Problem linked to .ICEauthority, need further debug 

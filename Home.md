@@ -6,7 +6,9 @@
     `(set-variable 'ycmd-server-command '("python2" "/path/to/ycmd/package")`  
     or  
     `(set-variable 'ycmd-server-command '("python3" "/path/to/ycmd/package")`
+
 ### Using `curl` as `request-backand`
+
 * [#344](https://github.com/abingham/emacs-ycmd/issues/344)  
     be sure that there is no proxy, to test it you could launch emacs with no_proxy environment variable:  
     `$ no_proxy="127.0.0.1" emacs`

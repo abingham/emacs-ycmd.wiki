@@ -13,4 +13,5 @@
     be sure that there is no proxy, to test it you could launch emacs with no_proxy environment variable:  
     `$ no_proxy="127.0.0.1" emacs`
 * [#365](https://github.com/abingham/emacs-ycmd/issues/365)  
-    Problem linked to .ICEauthority, need further debug 
+    Problem linked to .ICEauthority, need further debug  
+    workaround: `(setq request-backend 'url-retrieve)`
